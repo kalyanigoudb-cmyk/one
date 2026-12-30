@@ -86,6 +86,25 @@ html[data-theme="dark"] .newsletter{background:radial-gradient(ellipse at 90% 10
 @media(max-width:720px){.header{height:68px}.hero{padding-top:20px}.hero-panel{min-height:455px;border-radius:24px}.hero h1{font-size:clamp(42px,12vw,58px);letter-spacing:-2.8px}.hero p{font-size:13px}.section{padding-top:38px;padding-bottom:38px}.photo{height:clamp(155px,43vw,220px)}.benefits{padding-top:13px}}
 @media(prefers-reduced-motion:reduce){.hero-panel:before{transition:none}.hero-panel:hover:before{transform:none}}
 
+
+/* Dark theme contrast and surface refinements */
+html[data-theme="dark"] .announcement{background:#252d37;color:#e8edf2}
+html[data-theme="dark"] .announcement b{color:#f4c982}
+html[data-theme="dark"] header{box-shadow:0 8px 28px #0003}
+html[data-theme="dark"] .brand em{background:linear-gradient(100deg,#ff9a7f,#f0785f);background-clip:text;-webkit-background-clip:text;color:transparent}
+html[data-theme="dark"] .section-head .sub{color:#aab2bd}
+html[data-theme="dark"] .category small,html[data-theme="dark"] .benefit small{color:#aab2bd}
+html[data-theme="dark"] .sort option{background:#1b222b;color:#f2f3f5}
+html[data-theme="dark"] .editorial-card:after{background:linear-gradient(0deg,#080d10e8 0%,#080d1030 72%,transparent)}
+html[data-theme="dark"] .deal{border:1px solid #35443c}
+html[data-theme="dark"] .newsletter input{background:#171d25;border-color:#46505c}
+html[data-theme="dark"] .footer-col b{color:#f2f3f5}
+html[data-theme="dark"] .footer-about .brand{color:#f2f3f5}
+html[data-theme="dark"] .search:focus-within,html[data-theme="dark"] .newsletter input:focus{border-color:#f0785f;box-shadow:0 0 0 4px #f0785f22}
+html[data-theme="dark"] :where(a,button,input,select):focus-visible{outline-color:#ff9a7f}
+html[data-theme="dark"] .mobile-nav a:hover{background:#252d37;border-radius:8px}
+html[data-theme="dark"] .empty{color:#c3cad3}
+
 </style>
 </head>
 <body>
