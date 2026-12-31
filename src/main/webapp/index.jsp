@@ -121,9 +121,18 @@ html[data-theme="dark"] .empty{color:#c3cad3}
 html[data-theme="dark"] .user-panel{background:#1b222b}
 html[data-theme="dark"] .user-form input,html[data-theme="dark"] .user-form select,html[data-theme="dark"] .user-search,html[data-theme="dark"] .user-stat{background:#252d37;color:var(--ink);border-color:var(--line)}
 
+
+/* First-order promotion banner */
+.first-order-banner{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:9px 16px;text-align:center;background:linear-gradient(100deg,#a93e31,#e47758 55%,#b84430);color:#fff;font-size:12px;font-weight:800;letter-spacing:.045em}
+.first-order-banner strong{font:800 17px Manrope,sans-serif;letter-spacing:-.3px;color:#ffe2a8}
+.first-order-banner a{margin-left:5px;padding:5px 11px;border:1px solid #ffffff9c;border-radius:20px;color:#fff;font-size:10px;white-space:nowrap;transition:background .2s,color .2s}
+.first-order-banner a:hover{background:#fff;color:#a93e31}
+@media(max-width:520px){.first-order-banner{gap:6px;flex-wrap:wrap;font-size:10px;padding:8px 10px}.first-order-banner strong{font-size:15px}.first-order-banner a{font-size:9px}}
+html[data-theme="dark"] .first-order-banner{background:linear-gradient(100deg,#7f3029,#bd5742 55%,#8e392f)}
 </style>
 </head>
 <body>
+<div class="first-order-banner" role="region" aria-label="First order special offer"><span>WELCOME OFFER</span><strong>50% OFF</strong><span>YOUR FIRST ORDER</span><a href="#products" aria-label="Shop now and get 50 percent off your first order">SHOP NOW <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
 <div class="announcement">A LITTLE SOMETHING EXTRA — <b>FREE SHIPPING</b> ON YOUR FIRST ORDER</div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
